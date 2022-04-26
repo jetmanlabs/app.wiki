@@ -84,6 +84,8 @@ watch video
 
 https://user-images.githubusercontent.com/48234672/165217879-922f4d0c-28ff-45c0-8acd-f875d134a882.mp4
 
+<video src="https://user-images.githubusercontent.com/48234672/165217879-922f4d0c-28ff-45c0-8acd-f875d134a882.mp4" controls="controls" style="max-width: 730px;">
+</video>
 
 # Create Project
 
