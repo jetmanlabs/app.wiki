@@ -85,9 +85,8 @@ Click image below to watch video [click to play]
 
 # Create Project
 
-Jetman app saves all project suites and request data to user defined local filesystem and users can use github to collaborate with ther developers within their organizations. This way user credentials are safe within their premises without worrying about security and their API data on third party cloud providers. This makes Jetman unique and provides users a secure API deevlopment environment.
+Jetman app saves all project suites and request data to user defined local filesystem and users can use github to collaborate with ther developers within their organizations. This way user credentials are safe within their premises without worrying about security and their API data on third party cloud providers. This makes Jetman unique and provides users a secure API deevlopment environment and saves all data in your premises.
 
-#####  Steps create new project with user defined path
 - Open Jetman app and click on +New button (green button on top left)
 - Enter the project name and select where to create/save that project in your system.
 - After click on "create" button the project will created. Now yo can create suites and requests to save in this project.
@@ -108,20 +107,18 @@ Jetman allows you to import Jetman projects/suites or Postman WS or collections.
 - After click import button your postman Collection should be success.
 
 watch video
-
-https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4
+[![Import_postman_WS_collection](https://user-images.githubusercontent.com/48234672/165239787-7e110cdb-e8dd-40ab-8123-85cc4f7e9b06.png)](https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4)
 
 ### Import Postman **Workspace**
 
 - Open Jetman app and click on Import Tab (on top left)
 - Click on **Postman backup** from left menu.
 - Choose file of Postman Workspace backup which you want to import. (zip, json)
-- Enter new project name and choose directory where you want to Import Postman WS in your local system.
+- For Postman WS file, you will notice new fields to enter new project name and directory path where you want to Import Postman WS in your local system.
 - After click import button your postman Collection should be success.
 
 watch video
-
-https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4
+[![postman_ws_import](https://user-images.githubusercontent.com/48234672/165240287-0f461420-e44a-4076-b317-4389b564ef8c.png)](https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4)
 
 ### Import From Jetman
 
