@@ -57,7 +57,6 @@
 
 [![jetmanlabs video](http://i3.ytimg.com/vi/8pbItxrKSFc/hqdefault.jpg)](https://youtu.be/8pbItxrKSFc)
 
-[Watch the video](https://youtu.be/8pbItxrKSFc)
 ## Download Jetman App
 
 ![Microsoft logo](https://jetmanlabs.com/docs/media/ss/window.png)
@@ -80,7 +79,7 @@ If you want to create a create a new project with user defined path in your loca
 - Click on Send button on the right (green color)
 - Response will be displayed in right panel and response time and status code on right top side.
 
-watch video
+Click image below to watch video [click to play]
 
 [![jetman_send_first_request](https://user-images.githubusercontent.com/48234672/165219970-f90896fd-717c-4190-a0f5-cdfa304da408.png)](https://user-images.githubusercontent.com/48234672/165217879-922f4d0c-28ff-45c0-8acd-f875d134a882.mp4)
 
@@ -93,10 +92,7 @@ Jetman app saves all project suites and request data to user defined local files
 - Enter the project name and select where to create/save that project in your system.
 - After click on "create" button the project will created.
 
-watch video
-
-
-https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4
+[![jetman_create_new_project](https://user-images.githubusercontent.com/48234672/165220954-ad3f75c8-5a38-4f28-8095-450f805f809f.png)](https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4)
 
 # Import Project
 
