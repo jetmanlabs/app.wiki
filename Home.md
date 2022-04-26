@@ -96,7 +96,7 @@ Jetman app saves all project suites and request data to user defined local files
 
 # Import Project
 
-Jetman app provides Import project feature. It also can help to restore the project that was deleted mistakenly or for many purposes. You can import the project with json format.
+Jetman allows you to import Jetman projects/suites or Postman WS or collections.
 
 ### Import From Postman
 
