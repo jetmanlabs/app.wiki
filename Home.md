@@ -101,7 +101,7 @@ Click image below to watch video [click to play]
 
 Jetman allows you to import Jetman projects/suites or Postman WS or collections.
 
-### Import From Postman **Collection**
+1. ### Import From Postman **Collection**
 
 - Open Jetman app and click on **Import** Tab (on top left)
 - Click on **Postman backup** from left menu.
@@ -112,7 +112,7 @@ Click image below to watch video [click to play]
 
 [![Import_postman_WS_collection](https://user-images.githubusercontent.com/48234672/165239787-7e110cdb-e8dd-40ab-8123-85cc4f7e9b06.png)](https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4)
 
-### Import Postman **Workspace**
+2. ### Import Postman **Workspace**
 
 - Open Jetman app and click on **Import** Tab (on top left)
 - Click on **Postman backup** from left menu.
@@ -124,7 +124,7 @@ Click image below to watch video [click to play]
 
 [![postman_ws_import](https://user-images.githubusercontent.com/48234672/165240287-0f461420-e44a-4076-b317-4389b564ef8c.png)](https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4)
 
-### Import Existing Jetman Backup (Project/Suites)
+3. ### Import Existing Jetman Backup (Project/Suites)
 
 - Open Jetman app and click on **Import** button (on top left)
 - Click on **Jetman backup** from left menu.
