@@ -90,7 +90,9 @@ Jetman app saves all project suites and request data to user defined local files
 #####  Steps create new project with user defined path
 - Open Jetman app and click on +New button (green button on top left)
 - Enter the project name and select where to create/save that project in your system.
-- After click on "create" button the project will created.
+- After click on "create" button the project will created. Now yo can create suites and requests to save in this project.
+
+Note: As a next step, to save a request, you need to create suite first.
 
 [![jetman_create_new_project](https://user-images.githubusercontent.com/48234672/165220954-ad3f75c8-5a38-4f28-8095-450f805f809f.png)](https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4)
 
@@ -98,28 +100,24 @@ Jetman app saves all project suites and request data to user defined local files
 
 Jetman allows you to import Jetman projects/suites or Postman WS or collections.
 
-### Import From Postman
+### Import From Postman **Collection**
 
-1.Import Postman Collection
-
-#####  Steps Import Postman collection
-- Open Jetman app and click on Import button (on top left)
-- Click on postman backup from import tab to import postman Collection.
-- Choosing file of postman which you want to import.
-- After click import button your postman collection successfully imported under you existing jetman project.
+- Open Jetman app and click on Import Tab (on top left)
+- Click on **Postman backup** from left menu.
+- Choose file of postman Collection which you want to import. (zip, json)
+- After click import button your postman Collection should be success.
 
 watch video
 
 https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4
 
-2.Import Postman Workspace
+### Import Postman **Workspace**
 
-#####  Steps Import Postman Workspace
-- Open Jetman app and click on Import button (on top left)
-- Click on postman backup from import tab to import postman workspace.
-- Choosing file of postman which you want to import which is in Zip format.
-- Then enter project name and choose directory where you want to save project in your system.
-- After click import button your postman workspace successfully imported.
+- Open Jetman app and click on Import Tab (on top left)
+- Click on **Postman backup** from left menu.
+- Choose file of Postman Workspace backup which you want to import. (zip, json)
+- Enter new project name and choose directory where you want to Import Postman WS in your local system.
+- After click import button your postman Collection should be success.
 
 watch video
 
