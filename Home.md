@@ -73,7 +73,8 @@
 As you open app, Jetman app creates default project. you can check path from setting icon in bottom right footer.
 If you want to create a create a new project with user defined path in your local filesystem to save your suites and requests, refer [Create Project](#create-project).
 
-##### Steps to send your first request
+To send First request
+
 - Select Http method from 'GET' method dropdown.
 - Enter request url in 'Enter Request url here' text bar.
 - Add headers,auth,body as needed.
