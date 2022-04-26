@@ -16,8 +16,9 @@
 - [Getting Started](#getting-started)
 - [Create Project](#create-project)
 - [Import Project](#import-project)
-  - [Import from Postman](#import-from-postman)
-  - [Import from Jetman](#import-from-jetman)
+  - [Import From Postman Collection](#import-from-postman-collection)
+  - [Import Postman Workspace](#import-postman-workspace)
+  - [Import Existing Jetman Backup(Project/Suites)](#import-existing-jetman-backup)
 - [Manage Suites and Requests](#manage-suites-and-requests)
   - [Create suites and add Requests](#create-suites-and-add-requests)
   - [Modify suites or Requests](#modify-suites-or-requests)
@@ -101,7 +102,7 @@ Click image below to watch video [click to play]
 
 Jetman allows you to import Jetman projects/suites or Postman WS or collections.
 
-1. ### Import From Postman **Collection**
+### Import From Postman Collection
 
 - Open Jetman app and click on **Import** Tab (on top left)
 - Click on **Postman backup** from left menu.
@@ -112,7 +113,7 @@ Click image below to watch video [click to play]
 
 [![Import_postman_WS_collection](https://user-images.githubusercontent.com/48234672/165239787-7e110cdb-e8dd-40ab-8123-85cc4f7e9b06.png)](https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4)
 
-2. ### Import Postman **Workspace**
+### Import Postman Workspace
 
 - Open Jetman app and click on **Import** Tab (on top left)
 - Click on **Postman backup** from left menu.
@@ -124,7 +125,10 @@ Click image below to watch video [click to play]
 
 [![postman_ws_import](https://user-images.githubusercontent.com/48234672/165240287-0f461420-e44a-4076-b317-4389b564ef8c.png)](https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4)
 
-3. ### Import Existing Jetman Backup (Project/Suites)
+### Import Existing Jetman Backup
+
+User can Import shared or existing Jetman project export file (json), exported suite (json) or any cloned Jetman git repo or similar as directory, this option is popular if user use github to save API project to collaborated with other engineer within the organizations.
+
 
 - Open Jetman app and click on **Import** button (on top left)
 - Click on **Jetman backup** from left menu.
