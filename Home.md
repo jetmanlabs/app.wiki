@@ -127,15 +127,17 @@ Click image below to watch video [click to play]
 [![postman_ws_import](https://user-images.githubusercontent.com/48234672/165240287-0f461420-e44a-4076-b317-4389b564ef8c.png)](https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4)
 
 ### Import Existing Jetman Backup
+***
+
 
 User can Import shared or existing Jetman project export file (json), exported suite (json) or any cloned Jetman git repo or similar as directory, this option is popular if user use github to save API project to collaborated with other engineer within the organizations.
 
 
 - Open Jetman app and click on **Import** button (on top left)
 - Click on **Jetman backup** from left menu.
-- There are two buttons shown:
-   1.Backup button (green color). Select this if importing an Jetman json backup file.
-   2.Directory button(Blue color). Select if importing from Jetman backup directory. Mostly used if Jetman project is git cloned as directory in your local filesystem. 
+- There are two options:
+   > Backup button (green color). Select this if importing an Jetman json backup file.
+   > Directory button(Blue color). Select if importing from Jetman backup directory. Mostly used if Jetman project is git cloned as directory in your local filesystem. 
 - For backup file import, you will be asked for new project name and location to save project data. If importing suites json file, it will be imported in current project.
 - After click import button your Jetman backup/directory should be imported with success.
 
