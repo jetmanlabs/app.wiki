@@ -82,7 +82,8 @@ If you want to create a create a new project with user defined path in your loca
 
 watch video
 
-https://user-images.githubusercontent.com/48234672/164884955-2e4efd14-31b8-4538-961b-e70d77d1354d.mp4
+https://user-images.githubusercontent.com/48234672/165217771-610f73af-0903-414b-9acc-8b37129c5dcd.mp4
+
 
 # Create Project
 
