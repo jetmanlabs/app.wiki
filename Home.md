@@ -87,11 +87,13 @@ Click image below to watch video [click to play]
 
 Jetman app saves all project suites and request data to user defined local filesystem and users can use github to collaborate with ther developers within their organizations. This way user credentials are safe within their premises without worrying about security and their API data on third party cloud providers. This makes Jetman unique and provides users a secure API deevlopment environment and saves all data in your premises.
 
-- Open Jetman app and click on +New button (green button on top left)
+- Open Jetman app and click on **+New** button (green button on top left)
 - Enter the project name and select where to create/save that project in your system.
 - After click on "create" button the project will created. Now yo can create suites and requests to save in this project.
 
 Note: As a next step, to save a request, you need to create suite first.
+
+Click image below to watch video [click to play]
 
 [![jetman_create_new_project](https://user-images.githubusercontent.com/48234672/165220954-ad3f75c8-5a38-4f28-8095-450f805f809f.png)](https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4)
 
@@ -101,41 +103,40 @@ Jetman allows you to import Jetman projects/suites or Postman WS or collections.
 
 ### Import From Postman **Collection**
 
-- Open Jetman app and click on Import Tab (on top left)
+- Open Jetman app and click on **Import** Tab (on top left)
 - Click on **Postman backup** from left menu.
 - Choose file of postman Collection which you want to import. (zip, json)
-- After click import button your postman Collection should be success.
+- After click import button your Postman Collection import should be success.
 
-watch video
+Click image below to watch video [click to play]
+
 [![Import_postman_WS_collection](https://user-images.githubusercontent.com/48234672/165239787-7e110cdb-e8dd-40ab-8123-85cc4f7e9b06.png)](https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4)
 
 ### Import Postman **Workspace**
 
-- Open Jetman app and click on Import Tab (on top left)
+- Open Jetman app and click on **Import** Tab (on top left)
 - Click on **Postman backup** from left menu.
 - Choose file of Postman Workspace backup which you want to import. (zip, json)
 - For Postman WS file, you will notice new fields to enter new project name and directory path where you want to Import Postman WS in your local system.
-- After click import button your postman Collection should be success.
+- After click import button your Postman Collection import should be success.
 
-watch video
+Click image below to watch video [click to play]
+
 [![postman_ws_import](https://user-images.githubusercontent.com/48234672/165240287-0f461420-e44a-4076-b317-4389b564ef8c.png)](https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4)
 
-### Import From Jetman
+### Import Existing Jetman Backup (Project/Suites)
 
-1.Import Jetman Backup
-
-#####  Steps Import Jetman Backup
-- Open Jetman app and click on Import button (on top left)
-- Click on Jetman backup from import tab to import jetman backup.
+- Open Jetman app and click on **Import** button (on top left)
+- Click on **Jetman backup** from left menu.
 - There are two buttons shown:
-   1.Backup button(which is in green color) use for import jetman backup in json format.  
-   2.Directory button(which is in Blue color) use for import jetman backup in directory form.  
-- After select button then choose file which you want to import.
-- Then enter project name and select target folder where you want to save project in your system.
-- Then press import button and your project will successfully imported.
+   1.Backup button (green color). Select this if importing an Jetman json backup file.
+   2.Directory button(Blue color). Select if importing from Jetman backup directory. Mostly used if Jetman project is git cloned as directory in your local filesystem. 
+- For backup file import, you will be asked for new project name and location to save project data. If importing suites json file, it will be imported in current project.
+- After click import button your Jetman backup/directory should be imported with success.
 
-watch video
+Click image below to watch video [click to play]
+[![jetman_suite_import](https://user-images.githubusercontent.com/48234672/165242151-0f6478a5-3ccc-48f6-97cb-476532fd3d85.png)](
+https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4)
 
-https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4
 
 
