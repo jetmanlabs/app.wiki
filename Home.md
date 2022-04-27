@@ -113,7 +113,8 @@ Jetman allows you to import Jetman projects/suites or Postman WS or collections.
 
 Click image below to watch video [click to play]
 
-[![Import_postman_WS_collection](https://user-images.githubusercontent.com/48234672/165239787-7e110cdb-e8dd-40ab-8123-85cc4f7e9b06.png)](https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4)
+[![Import_postman_WS_collection](https://user-images.githubusercontent.com/48234672/165239787-7e110cdb-e8dd-40ab-8123-85cc4f7e9b06.png)](https://user-images.githubusercontent.com/83591484/165433270-4fd06a55-22bc-4a79-ac9f-800b5d1d2131.mp4)
+
 
 ### Import Postman Workspace
 
