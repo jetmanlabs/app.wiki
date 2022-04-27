@@ -147,7 +147,20 @@ https://user-images.githubusercontent.com/83591484/165556916-1a29536b-6882-4429-
 
 # Manage Suites and Requests
 
-## Create suites and add Requests
+JETMAN Suites are group of saved requests that you can organize into folders. Every suites having requests in JETMAN appears under the suite tab of the sidebar.
+
+### Create suites and add Requests
+
+- Create **New Suite** under suite tab which is lying besides history.
+- Then click on add suite button and enter name of suite according to your choice and then save it.
+- After suite is created then click on New Request from side 3 dots.
+- Then enter request name and save it.
+- Select the method of request like Get,Post,Put etc according to your requirement.
+- Then enter URL in URL section and hit the save button.
+
+Click image below to watch video [click to play]
+[![suitecreate](https://user-images.githubusercontent.com/83591484/165560388-dbc576b1-ab84-44c2-87ed-0fae9c124c05.PNG)](
+https://user-images.githubusercontent.com/83591484/165556916-1a29536b-6882-4429-9fae-d6b6349eaa26.mp4)
 
 
 
