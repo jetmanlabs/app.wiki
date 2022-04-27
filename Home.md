@@ -99,6 +99,9 @@ Click image below to watch video [click to play]
 
 [![jetman_create_new_project](https://user-images.githubusercontent.com/48234672/165220954-ad3f75c8-5a38-4f28-8095-450f805f809f.png)](https://user-images.githubusercontent.com/83591484/164969326-b6956d72-bd60-4a33-8c72-b17a24c39df5.mp4)
 
+https://user-images.githubusercontent.com/83591484/165430968-0ef01862-05e1-46e2-9ce2-b84d98e06f15.mp4
+
+
 # Import Project
 
 Jetman allows you to import Jetman projects/suites or Postman WS or collections.
