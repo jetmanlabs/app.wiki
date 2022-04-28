@@ -4,7 +4,6 @@
 * Jetman is an API management platform to allow users to design, develop, test and collaborate with others to accelarate API development. Jetman platform provide secure ecosystem by allowing users to keep all their API data on their local premises and not worry of their data and credentials being shared to any third part cloud provider.
 * Jetman saves all data on user premises, and users can use github or similar platform to collaborate within their organizations.
 
-
 ## Jetman Products and Offerings
 - Jetman Studio - Manage, Design and develop API's
 - Jetman Runner - Run entire project or suites for QA/Testing
@@ -173,5 +172,5 @@ You can Rename and delete the Request,Suites as per your requirement.
 
 Click image below to watch video [click to play]
 
-[![suitecreate](https://user-images.githubusercontent.com/83591484/165560388-dbc576b1-ab84-44c2-87ed-0fae9c124c05.PNG)](
+[![rename](https://user-images.githubusercontent.com/83591484/165668628-9aefe41e-bae3-4c71-95e4-b4bf05375115.PNG)](
 https://user-images.githubusercontent.com/83591484/165556916-1a29536b-6882-4429-9fae-d6b6349eaa26.mp4)
