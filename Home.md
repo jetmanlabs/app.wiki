@@ -158,10 +158,11 @@ JETMAN Suites are group of saved requests that you can organize into folders. Ev
 - Select the method of request like Get,Post,Put etc according to your requirement.
 - Then enter URL in URL section and hit the save button.
 
+
 Click image below to watch video [click to play]
 
 [![suitecreate](https://user-images.githubusercontent.com/83591484/165560388-dbc576b1-ab84-44c2-87ed-0fae9c124c05.PNG)](
-https://user-images.githubusercontent.com/83591484/165556916-1a29536b-6882-4429-9fae-d6b6349eaa26.mp4)
+https://user-images.githubusercontent.com/83591484/165667749-9fc7dacf-9353-465f-8933-22b0e5d689d8.mp4)
 
 ### Modify Suites or Requests
 
