@@ -173,4 +173,4 @@ You can Rename and delete the Request,Suites as per your requirement.
 Click image below to watch video [click to play]
 
 [![rename](https://user-images.githubusercontent.com/83591484/165668628-9aefe41e-bae3-4c71-95e4-b4bf05375115.PNG)](
-https://user-images.githubusercontent.com/83591484/165556916-1a29536b-6882-4429-9fae-d6b6349eaa26.mp4)
+https://user-images.githubusercontent.com/83591484/165670810-e929d235-cccd-4c05-b7f9-e5c82e0c676a.mp4)
