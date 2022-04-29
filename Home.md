@@ -188,5 +188,5 @@ JETMAN Provide Drag and Drop feature. you can re-order Suites,Requests in the si
 ```diff
 
 + **Note:**
-- Make sure your location Suite is open. Like in this screenshot Suite3 is open. 
+Make sure your location Suite is open. Like in this screenshot Suite3 is open. 
 ```
