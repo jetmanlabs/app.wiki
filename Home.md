@@ -184,3 +184,9 @@ JETMAN Provide Drag and Drop feature. you can re-order Suites,Requests in the si
 - Select the Suite, Request which you want to move.
 - Drag with mouse and release the mouse where you want to place your request and suite.<br>
    **Note:**- Make sure your location Suite is open. Like in this screenshot Suite3 is open. 
+
+
+Click image below to watch video [click to play]
+
+[![rename](https://user-images.githubusercontent.com/83591484/165668628-9aefe41e-bae3-4c71-95e4-b4bf05375115.PNG)](
+https://user-images.githubusercontent.com/83591484/165674774-2de3e47a-aba4-43f4-87e8-3bc1dc7e39cc.mp4)
