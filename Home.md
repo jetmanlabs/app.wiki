@@ -176,7 +176,15 @@ Click image below to watch video [click to play]
 https://user-images.githubusercontent.com/83591484/165674774-2de3e47a-aba4-43f4-87e8-3bc1dc7e39cc.mp4)
 
 
+### Reorder/Move Suites or Requests
 
+JETMAN Provide Drag and Drop feature. you can re-order Suites,Requests in the sidebar by selecting them and dragging them to their new place. It will help you organize your Suites,Requests in a way that you like.
 
-
-
+**1.Drag and Drop Suites or Requests**
+- Select the Suite, Request which you want to move.
+- Drag with mouse and release the mouse where you want to place your request and suite.
+  **Note:** Make sure your location Suite is open. Like in this screenshot Suite3 is open. 
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
