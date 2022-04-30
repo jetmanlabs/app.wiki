@@ -244,3 +244,24 @@ This result Fail because name is wrong.Expected Value that we entered and actual
 ![assertionfailed](https://user-images.githubusercontent.com/83591484/166091933-51423806-3f66-4f2d-839a-397b4b073882.PNG)
 
 # Response Extractor and Run-time Variables
+
+### What is Response Extractor?
+Response Extractor basically extracts the response in following way. In this we are going to show you the following tasks as follows. For retrieving data you need to enter the following examples in 'Response Extractor' body.
+
+### Extract and save response fields in runtime-variables
+
+You can use Runtime Variables you created just like environment variables.Runtime variable are stored temparory until you refresh the page .
+ Set the Key/Value pair by using setEnv() function as shown. - Key is stored in "double quote" & Value is after comma
+```etEnv("key",value) ```. Discuss in details in code as shown bellow.
+
+```diff
+
+//response of email for particular URL is in email
+let id = response.body.id;
+
+//Now Set the the variable it for Runtime Variables
+setEnv("id", id );
+
+```
+
+### How to use runtime-variables in requests?
