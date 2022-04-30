@@ -232,3 +232,13 @@ Click image below to watch video [click to play]
 
 [![assertion](https://user-images.githubusercontent.com/83591484/166091209-316a9d74-a4c0-42b2-8c1b-e2cb791ced5e.PNG)](
 https://user-images.githubusercontent.com/83591484/166091783-3c3f7809-8d9d-4713-b33c-e0180dc4b221.mp4)
+
+### Assertion Failed
+
+This result Fail because name is wrong.Expected Value that we entered and actual value is right value that assertion test give.
+
+1. **Expected Value** is 25 thats what we write.<br>
+2. **Actual Value** is the right id value=30.<br>
+3. **Operator** is which operation we do in assertion.<br>
+![assertionfailed](https://user-images.githubusercontent.com/83591484/166091880-db6f8b56-bc40-4e46-92ff-9ff992da351b.PNG)
+
