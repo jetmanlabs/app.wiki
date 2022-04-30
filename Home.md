@@ -252,7 +252,7 @@ Response Extractor basically extracts the response in following way. In this we 
 
 You can use Runtime Variables you created just like environment variables.Runtime variable are stored temparory until you refresh the page .
  Set the Key/Value pair by using setEnv() function as shown. - Key is stored in "double quote" & Value is after comma
-```etEnv("key",value) ```. Discuss in details in code as shown bellow.
+```setEnv("key",value) ```. Discuss in details in code as shown bellow.
 
 ```diff
 
@@ -265,3 +265,9 @@ setEnv("id", id );
 ```
 
 ### How to use runtime-variables in requests?
+
+**Steps**
+- Set the variable in **Response Extractor** Window .
+- Put ``` setEnv("key",value)  ``` command in  Response Extractor tab and send the request with send button.
+- Use that variable Name  in request as ${key}.
+- It stores in ${key} variable till the page is refreshed. So this value is temporary stored.
