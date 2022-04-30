@@ -201,3 +201,7 @@ Click image below to watch video [click to play]
 
 [![move2](https://user-images.githubusercontent.com/83591484/166089146-4c54506f-95ca-424e-bfd2-a851514710fc.PNG)](
 https://user-images.githubusercontent.com/83591484/166089246-6c5cbd03-4b3f-4f2b-b3da-60bd5a4a70f7.mp4)
+
+#Response Assertions and Validations
+
+The main purpose of a test is to identify that for a situation given parameters of the system are as expected. To force that the parameters of the system are correct you need to assert the expected values with the actual values during a test run. Assertions are used to assert that expected and a values during a test run match. If they don’t match, the test fails with the output pointing directly to the failure.
