@@ -222,12 +222,13 @@ let id = response.body.data.id;
 assert.equal(id,"2");
 
 ```
-***Steps***
+**Steps**
 - Send the request and open ***Assertions*** tab.
 - Put ```assert.equal() ``` command in  Assertion tab and send the request with send button.
 - Check the assertion result in Response Assertion result tab in right side panel.
 
 Click image below to watch video [click to play]
 
+
 [![assertion](https://user-images.githubusercontent.com/83591484/166091209-316a9d74-a4c0-42b2-8c1b-e2cb791ced5e.PNG)](
-https://user-images.githubusercontent.com/83591484/166089246-6c5cbd03-4b3f-4f2b-b3da-60bd5a4a70f7.mp4)
+https://user-images.githubusercontent.com/83591484/166091783-3c3f7809-8d9d-4713-b33c-e0180dc4b221.mp4)
