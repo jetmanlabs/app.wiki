@@ -212,11 +212,13 @@ Assertion is basically validating API response .And it is Node Js library Click 
 
 ### How to do Assertion?
 
+By Using: **assert.equal()** method compare the values from it's response.
+
 ```diff
 <!-- Let id for response of id -->
 let id = response.body.data.id;
 
-//Now compare the value of ID
+<!-- Now compare the value of ID -->
 assert.equal(id,"2");
 
 ```
