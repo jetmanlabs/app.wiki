@@ -213,7 +213,7 @@ Assertion is basically validating API response .And it is Node Js library Click 
 ### How to do Assertion?
 
 ```diff
-//Let id for response of id
+<!-- Let id for response of id -->
 let id = response.body.data.id;
 
 //Now compare the value of ID
