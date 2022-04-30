@@ -188,5 +188,5 @@ JETMAN Provide Drag and Drop feature. you can re-order Suites,Requests in the si
 
 Click image below to watch video [click to play]
 
-[![rename](https://user-images.githubusercontent.com/83591484/165668628-9aefe41e-bae3-4c71-95e4-b4bf05375115.PNG)](
+[![suitemove](https://user-images.githubusercontent.com/83591484/166088654-051c99ef-230e-4af2-8ad6-e14bd530059d.PNG)](
 https://user-images.githubusercontent.com/83591484/165674774-2de3e47a-aba4-43f4-87e8-3bc1dc7e39cc.mp4)
