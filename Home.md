@@ -240,5 +240,7 @@ This result Fail because name is wrong.Expected Value that we entered and actual
 1. **Expected Value** is 25 thats what we write.<br>
 2. **Actual Value** is the right id value=30.<br>
 3. **Operator** is which operation we do in assertion.<br>
-![assertionfailed](https://user-images.githubusercontent.com/83591484/166091880-db6f8b56-bc40-4e46-92ff-9ff992da351b.PNG)
 
+![assertionfailed](https://user-images.githubusercontent.com/83591484/166091933-51423806-3f66-4f2d-839a-397b4b073882.PNG)
+
+# Response Extractor and Run-time Variables
