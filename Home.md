@@ -269,11 +269,12 @@ setEnv("id", id );
 - Set the variable in **Response Extractor** Window .
 - Put ``` setEnv("key",value)  ``` command in  Response Extractor tab and send the request with send button.
 - Use that variable Name  in request as ${key}.
-- It stores in ${key} variable till the page is refreshed. So this value is temporary stored.
+- It stores in ${key} dynamic variable till the page is refreshed. So this value is temporary stored.
 
 Click image below to watch video [click to play]
 
 [![setenv](https://user-images.githubusercontent.com/83591484/166092377-01057dd4-6d25-41fd-aa3e-664e704a0eda.PNG)](
-https://user-images.githubusercontent.com/83591484/166091783-3c3f7809-8d9d-4713-b33c-e0180dc4b221.mp4)
+https://user-images.githubusercontent.com/83591484/166093448-de031345-1d59-462a-a817-57559fa8a1c8.mp4)
+
 
 
