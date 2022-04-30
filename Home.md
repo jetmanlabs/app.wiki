@@ -207,5 +207,5 @@ https://user-images.githubusercontent.com/83591484/166089246-6c5cbd03-4b3f-4f2b-
 The main purpose of a test is to identify that for a situation given parameters of the system are as expected. To force that the parameters of the system are correct you need to assert the expected values with the actual values during a test run. Assertions are used to assert that expected and a values during a test run match. If they don’t match, the test fails with the output pointing directly to the failure.
 
 ### What is assertion?
-Assertion is basically validating API response .And it is NodeJs library Click here for Read More About Assertion on NodeJs documentation- 
-[Link to Portfolio Website](https://nodejs.org/api/assert.html)
+Assertion is basically validating API response .And it is Node Js library Click here for Read More About Assertion on NodeJs documentation- 
+[Link Node Js documentation](https://nodejs.org/api/assert.html)
