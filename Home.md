@@ -295,9 +295,9 @@ https://user-images.githubusercontent.com/83591484/166137192-43c48c42-2913-49c5-
 
 An environment is a key-value pair. You can create environment variables by clicking on "Environment" from the sidebar. Environment variable are stored permanently until you delete it.Environment variables enable you to tailor your processing to different environments, for example local development versus testing or production. Only one environment can be active at a time.
 
-## How to Create Environment Variables explained in below steps-
+### How to Create Environment Variables explained in below steps-
 -  Click on New Environment under Env tab: A modal box will be Opened.Click on +New Environment.
 -  Enter Environment Name, Key and Value (We can add multiple Key/Value pairs with different name) as shown.
 
-## How to use environment variable?
+### How to use environment variable?
 - Declare the variable in URL section.
