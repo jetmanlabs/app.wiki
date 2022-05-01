@@ -315,3 +315,14 @@ Click image below to watch video [click to play]
 
 [![EnvVariable](https://user-images.githubusercontent.com/83591484/166138268-d6b8f183-330c-413f-950a-327fdec1bc0f.PNG)](
 https://user-images.githubusercontent.com/83591484/166138289-81f55540-0267-4330-ad5d-e9887acb94d9.mp4)
+
+# Runner Module
+
+Runner module differs from studio module as in studio single request is sent and the response of single request will be shown, but in runner module you can select multiple suites having requests and get the response of all selected suites at same time. First we discuss about Runner window which is shown after click Runner on navbar in Studio.
+
+### Runner Window
+Click on Runner for open Runner window.
+
+![runner](https://user-images.githubusercontent.com/83591484/166141591-ebc086d3-4d97-4899-ae32-c012299661ed.PNG)
+
+
