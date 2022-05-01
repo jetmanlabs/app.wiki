@@ -27,7 +27,7 @@
   - [Extract and save response fields in runtime-variables](#extract-and-save-response-fields-in-runtime-variables)
   - [How to use runtime-variables in requests](#how-to-use-runtime-variables-in-requests)
   - [Example-Automating Authentication using response extractor](Example-Automating-Authentication-using-response-extractor)
-- [Environment Variables](#Env-Variables)
+- [Environment Variables](#Environment-Variables)
   - [Run suites with various env using user defined env](#Run-suites-with-various-env-using-user-defined-env)
 - [Switch Projects](#Switch-Projects)
 - [Runner Module](#Runner-Module)
