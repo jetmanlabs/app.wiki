@@ -341,6 +341,8 @@ https://user-images.githubusercontent.com/83591484/166141591-ebc086d3-4d97-4899-
 - Open Runner module.
 - Run all suites at same time by tick all the suites and press run button.
 
+Click image below to watch video [click to play]
+
 [![runner](https://user-images.githubusercontent.com/83591484/166142898-df5b8986-e5e8-4993-a21e-4362cdd576d5.PNG)](
 https://user-images.githubusercontent.com/83591484/166142901-25f5ee6f-a457-4060-8cc3-b195b223ceab.mp4)
 
