@@ -288,5 +288,6 @@ Uses of ``` setEnv("key",value) ``` in response extractor-
 
 Click image below to watch video [click to play]
 
-[![setenv](https://user-images.githubusercontent.com/83591484/166092377-01057dd4-6d25-41fd-aa3e-664e704a0eda.PNG)](
-https://user-images.githubusercontent.com/83591484/166093448-de031345-1d59-462a-a817-57559fa8a1c8.mp4)
+[![token](https://user-images.githubusercontent.com/83591484/166137187-8704a980-ee75-4900-9798-2ccbc66040da.PNG)](
+https://user-images.githubusercontent.com/83591484/166137192-43c48c42-2913-49c5-85fa-c02e3c31dad8.mp4)
+
