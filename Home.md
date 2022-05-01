@@ -323,6 +323,7 @@ Runner module differs from studio module as in studio single request is sent and
 ### Runner Window
 Click on Runner for open Runner window.
 
-![runner](https://user-images.githubusercontent.com/83591484/166141591-ebc086d3-4d97-4899-ae32-c012299661ed.PNG)
+[![runner](https://user-images.githubusercontent.com/83591484/166141591-ebc086d3-4d97-4899-ae32-c012299661ed.PNG)](
+https://user-images.githubusercontent.com/83591484/166141591-ebc086d3-4d97-4899-ae32-c012299661ed.PNG)
 
 
