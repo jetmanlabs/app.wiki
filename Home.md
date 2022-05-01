@@ -296,11 +296,22 @@ https://user-images.githubusercontent.com/83591484/166137192-43c48c42-2913-49c5-
 An environment is a key-value pair. You can create environment variables by clicking on "Environment" from the sidebar. Environment variable are stored permanently until you delete it.Environment variables enable you to tailor your processing to different environments, for example local development versus testing or production. Only one environment can be active at a time. Environment Variables allows you to re-use values at multiple places.In dynamic variable stores response temporary but in Environment variable stores response permanently so that we can use that response in future also.
 
 ### How to Create Environment Variables explained in below steps-
+
 -  Click on New Environment under Env tab: A modal box will be Opened.Click on +New Environment.
 -  Enter Environment Name, Key and Value (We can add multiple Key/Value pairs with different name) as shown.
 
-### How to use environment variable?
+Click image below to watch video [click to play]
 
-- Declare the variable ``` ${Key} ``` in URL section, headers, params etc any where you want to use.
-- Select the Env vaeiable from upper dropdown which you want to use.
+[![createEnv](https://user-images.githubusercontent.com/83591484/166137871-bc2fa502-7eca-40d6-8d5e-f689b1e4691b.PNG)](
+https://user-images.githubusercontent.com/83591484/166137877-fedcca5f-ef78-4c02-9523-9959e783f1f0.mp4)
+
+### How to use environment variable explained in below steps-
+
+- Declare the variable ``` ${Key} ``` in URL section, headers, params etc. any where you want to use.
+- Select the Env variable from upper dropdown which you want to use.
 - Then send the request.
+
+Click image below to watch video [click to play]
+
+[![token](https://user-images.githubusercontent.com/83591484/166137187-8704a980-ee75-4900-9798-2ccbc66040da.PNG)](
+https://user-images.githubusercontent.com/83591484/166137192-43c48c42-2913-49c5-85fa-c02e3c31dad8.mp4)
