@@ -282,6 +282,10 @@ Uses of ``` setEnv("key",value) ``` in response extractor-
 1.Use in headers.
 2.Automating Authentication.
 
+**Steps-**
+- In response extractor use token variable ``` setEnv("token ",value) ``` for save token response value.
+- Use that variable instead of using token value in next authorization request. Check video for more details.
+
 Click image below to watch video [click to play]
 
 [![setenv](https://user-images.githubusercontent.com/83591484/166092377-01057dd4-6d25-41fd-aa3e-664e704a0eda.PNG)](
