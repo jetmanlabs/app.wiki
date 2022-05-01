@@ -27,7 +27,7 @@
   - [Extract and save response fields in runtime-variables](#extract-and-save-response-fields-in-runtime-variables)
   - [How to use runtime-variables in requests](#how-to-use-runtime-variables-in-requests)
   - [Example-Automating Authentication using response extractor](Example-Automating-Authentication-using-response-extractor)
-- [Env Variables](#Env-Variables)
+- [Environment Variables](#Env-Variables)
   - [Run suites with various env using user defined env](#Run-suites-with-various-env-using-user-defined-env)
 - [Switch Projects](#Switch-Projects)
 - [Runner Module](#Runner-Module)
@@ -291,3 +291,13 @@ Click image below to watch video [click to play]
 [![token](https://user-images.githubusercontent.com/83591484/166137187-8704a980-ee75-4900-9798-2ccbc66040da.PNG)](
 https://user-images.githubusercontent.com/83591484/166137192-43c48c42-2913-49c5-85fa-c02e3c31dad8.mp4)
 
+# Environment Variables
+
+An environment is a key-value pair. You can create environment variables by clicking on "Environment" from the sidebar. Environment variable are stored permanently until you delete it.Environment variables enable you to tailor your processing to different environments, for example local development versus testing or production. Only one environment can be active at a time.
+
+## How to Create Environment Variables explained in below steps-
+-  Click on New Environment under Env tab: A modal box will be Opened.Click on +New Environment.
+-  Enter Environment Name, Key and Value (We can add multiple Key/Value pairs with different name) as shown.
+
+## How to use environment variable?
+- Declare the variable in URL section.
