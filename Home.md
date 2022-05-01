@@ -313,5 +313,5 @@ https://user-images.githubusercontent.com/83591484/166137877-fedcca5f-ef78-4c02-
 
 Click image below to watch video [click to play]
 
-[![token](https://user-images.githubusercontent.com/83591484/166137187-8704a980-ee75-4900-9798-2ccbc66040da.PNG)](
-https://user-images.githubusercontent.com/83591484/166137192-43c48c42-2913-49c5-85fa-c02e3c31dad8.mp4)
+[![EnvVariable](https://user-images.githubusercontent.com/83591484/166138268-d6b8f183-330c-413f-950a-327fdec1bc0f.PNG)](
+https://user-images.githubusercontent.com/83591484/166138289-81f55540-0267-4330-ad5d-e9887acb94d9.mp4)
