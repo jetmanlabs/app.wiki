@@ -276,5 +276,13 @@ Click image below to watch video [click to play]
 [![setenv](https://user-images.githubusercontent.com/83591484/166092377-01057dd4-6d25-41fd-aa3e-664e704a0eda.PNG)](
 https://user-images.githubusercontent.com/83591484/166093448-de031345-1d59-462a-a817-57559fa8a1c8.mp4)
 
+### Example-Automating Authentication using response extractor
 
+Uses of ``` setEnv("key",value) ``` in response extractor-
+1.Use in headers.
+2.Automating Authentication.
 
+Click image below to watch video [click to play]
+
+[![setenv](https://user-images.githubusercontent.com/83591484/166092377-01057dd4-6d25-41fd-aa3e-664e704a0eda.PNG)](
+https://user-images.githubusercontent.com/83591484/166093448-de031345-1d59-462a-a817-57559fa8a1c8.mp4)
