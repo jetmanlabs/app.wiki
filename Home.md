@@ -349,7 +349,7 @@ https://user-images.githubusercontent.com/83591484/166142901-25f5ee6f-a457-4060-
 ### Using Env and Iterations
 
 **Iterations:** Iteration tends to "No. of times Responses" of all suites came.
-
+**Environment variables** : Variables enable you to store and reuse values in Jetman. By storing a value as a variable, you can reference it throughout your Suites, environments, requests, and test scripts. Variables help you work efficiently.<br>
 **Using Environment variables in Runner**
 - Select the environment variable in Runner window which we want to use.
 - We Select different Environment Variable in runner for different response.
