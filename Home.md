@@ -350,7 +350,7 @@ https://user-images.githubusercontent.com/83591484/166142901-25f5ee6f-a457-4060-
 
 **Iterations:** Iteration tends to "No. of times Responses" of all suites came.
 
-** Using Environment variables in Runner**
+**Using Environment variables in Runner**
 - Select the environment variable in Runner window which we want to use.
 - We Select different Environment Variable in runner for different response.
 
