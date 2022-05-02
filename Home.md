@@ -358,3 +358,13 @@ Click image below to watch video [click to play]
 
 [![EnvRunner](https://user-images.githubusercontent.com/83591484/166289495-c40fe3bb-f708-4a6b-9a02-845a98ce9f91.png)](
 https://user-images.githubusercontent.com/83591484/166288685-f4f1eb39-f528-4d39-a4f5-f0582114f687.mp4)
+
+### Understanding Responses and Assertions
+
+In runner Module all request response and assertion result check very easily.
+
+Click image below to watch video [click to play]
+
+
+[![Runnerwindow](https://user-images.githubusercontent.com/83591484/166291723-98895459-0fcb-4f8f-897e-aabe047ef66a.png)](
+https://user-images.githubusercontent.com/83591484/166292470-57c8eb62-50f6-444f-a84d-7a8ba7e2c931.mp4)
