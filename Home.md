@@ -34,7 +34,7 @@
   - [How to run all requests using runner](#How-to-run-all-requests-using-runner)
   - [Using Env and Iterations](#Using-Env-and-Iterations)
   - [Understanding Responses and Assertions](#Understanding-Responses-and-Assertions)
-- [Share Project/Suites](#Share-Project/Suites)
+- [Share and exporting Project/Suites](#Share-and-exporting-Project/Suites)
 - [Import and Export from Curl](#Import-and-Export-from-Curl)
   - [Import from Curl](#Import-from-Curl)
   - [Export to Curl](#Export-to-Curl)
@@ -368,4 +368,20 @@ Click image below to watch video [click to play]
 [![Runnerwindow](https://user-images.githubusercontent.com/83591484/166291723-98895459-0fcb-4f8f-897e-aabe047ef66a.png)](
 https://user-images.githubusercontent.com/83591484/166292470-57c8eb62-50f6-444f-a84d-7a8ba7e2c931.mp4)
 
-# Share Project/Suites
+# Share and exporting  Project/Suites
+
+Jetman can import and export Jetman data, including Suites, environments, History and Authentication data. Jetman can also import non-Jetman  data in the form of Postman to help you consolidate your API development workflow.
+
+### Share and exporting  Project
+
+Jetman allows you to share the project via email and also supports export project.<br>
+
+### How to Share and exporting  Project?
+- Click on export button from upper left side.
+- Export project in the form of json file or share via email. You Can Export Your history, Suites, Environment Variable which you want to save with project.
+
+Click image below to watch video [click to play]
+
+[![export](https://user-images.githubusercontent.com/83591484/166294224-8376d674-8984-4f60-bb4a-b34f076a0e47.png)](
+https://user-images.githubusercontent.com/83591484/166292470-57c8eb62-50f6-444f-a84d-7a8ba7e2c931.mp4)
+
