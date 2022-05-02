@@ -347,3 +347,14 @@ Click image below to watch video [click to play]
 https://user-images.githubusercontent.com/83591484/166142901-25f5ee6f-a457-4060-8cc3-b195b223ceab.mp4)
 
 ### Using Env and Iterations
+
+**Iterations:** Iteration tends to "No. of times Responses" of all suites came.
+
+** Using Environment variables in Runner**
+- Select the environment variable in Runner window which we want to use.
+- We Select different Environment Variable in runner for different response.
+
+Click image below to watch video [click to play]
+
+[![runner2](https://user-images.githubusercontent.com/83591484/166142981-e1aa56a6-93bc-4163-896a-b4120c6900fc.PNG)](
+https://user-images.githubusercontent.com/83591484/166288685-f4f1eb39-f528-4d39-a4f5-f0582114f687.mp4)
