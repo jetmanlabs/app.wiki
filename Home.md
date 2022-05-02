@@ -357,7 +357,7 @@ https://user-images.githubusercontent.com/83591484/166142901-25f5ee6f-a457-4060-
 Click image below to watch video [click to play]
 
 [![EnvRunner](https://user-images.githubusercontent.com/83591484/166289495-c40fe3bb-f708-4a6b-9a02-845a98ce9f91.png)](
-https://user-images.githubusercontent.com/83591484/166288685-f4f1eb39-f528-4d39-a4f5-f0582114f687.mp4)
+https://user-images.githubusercontent.com/83591484/166292826-db190384-90d8-484c-a105-dc5000facfca.mp4)
 
 ### Understanding Responses and Assertions
 
