@@ -387,7 +387,7 @@ https://user-images.githubusercontent.com/83591484/166402405-ae4b4d50-3f38-4af5-
 
 # Import and Export from Curl
 
-In Jetman, generate cURL code in easy steps.
+In Jetman, Export , import  cURL code in easy steps.
 
 ### What is cURL Request?
 
@@ -423,3 +423,9 @@ curl""https://mock.jetmanlabs.com/bf12d9f8-ee92-46c7-9ca4-a060c52fd6c7/GenerateU
 - First Send request.
 - Click on cURL code Tab.
 - cURL code successfully generated. Copy your cURL code with copy cURL button.
+
+### How to Import cURL code in Jetman?
+
+- To import your cURL code into Jetman, select Import in upper left.
+- Select cURL import in Import Tab.
+- Paste your cURL in textbox and Click on Import Now button. cURL is successfully imported.
