@@ -382,6 +382,13 @@ Jetman allows you to share the project via email and also supports export projec
 
 Click image below to watch video [click to play]
 
+[![export](https://user-images.githubusercontent.com/83591484/166403248-b60d9ae2-906e-468c-b1fc-1080e29bcdd8.png)](
+https://user-images.githubusercontent.com/83591484/166403291-4e244ec1-379a-4681-8a76-5dcbec7fe66d.mp4)
+
+### Share and exporting  Suite
+
+Click image below to watch video [click to play]
+
 [![exportsuite](https://user-images.githubusercontent.com/83591484/166402378-b66e5189-4a91-473c-aef7-02a4b26545af.png)](
 https://user-images.githubusercontent.com/83591484/166402405-ae4b4d50-3f38-4af5-aab5-811808a7764c.mp4)
 
