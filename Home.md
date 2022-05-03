@@ -419,3 +419,7 @@ curl""https://mock.jetmanlabs.com/bf12d9f8-ee92-46c7-9ca4-a060c52fd6c7/GenerateU
 ```
 
 ### How to generate cURL code in Jetman?
+
+- First Send request.
+- Click on cURL code Tab.
+- cURL code successfully generated. Copy your cURL code with copy cURL button.
