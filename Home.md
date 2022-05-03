@@ -392,5 +392,5 @@ In Jetman, generate cURL code in easy steps.
 ### What is cURL Request?
 
  cURL stands for “client URL” and is a command line tool that allows you to interact with websites. You can use it to make any type of web request.<br /><br /> The syntax for the curl command is as follows: <b>curl [options] [URL...]</b>
-                <br /> <br /><b>Curl Options</b> </br>• -X , --request - The HTTP method to be used.<br /> • -i , --include - Include the response headers.<br /> • -d , --data - The data to be sent.
+                <br /> <br /><b>Curl Options</b> <br>• -X , --request - The HTTP method to be used.<br /> • -i , --include - Include the response headers.<br /> • -d , --data - The data to be sent.
                 <br /> • -H , --header - Additional header to be sent.
