@@ -368,7 +368,7 @@ Click image below to watch video [click to play]
 [![Runnerwindow](https://user-images.githubusercontent.com/83591484/166291723-98895459-0fcb-4f8f-897e-aabe047ef66a.png)](
 https://user-images.githubusercontent.com/83591484/166292470-57c8eb62-50f6-444f-a84d-7a8ba7e2c931.mp4)
 
-# Share and exporting  Project/Suites
+# Share and exporting Project/Suites
 
 Jetman can import and export Jetman data, including Suites, environments, History and Authentication data. Jetman can also import non-Jetman  data in the form of Postman to help you consolidate your API development workflow.
 
@@ -425,13 +425,13 @@ curl""https://mock.jetmanlabs.com/bf12d9f8-ee92-46c7-9ca4-a060c52fd6c7/GenerateU
 
 ```
 
-### How to generate cURL code in Jetman?
+### Export to Curl
 
 - First Send request.
 - Click on cURL code Tab.
 - cURL code successfully generated. Copy your cURL code with copy cURL button.
 
-### How to Import cURL code in Jetman?
+### Import from Curl
 
 - To import your cURL code into Jetman, select Import in upper left.
 - Select cURL import in Import Tab.
