@@ -395,9 +395,27 @@ In Jetman, generate cURL code in easy steps.
                 <br /> <br /><b>Curl Options</b> <br>• -X , --request - The HTTP method to be used.<br /> • -i , --include - Include the response headers.<br /> • -d , --data - The data to be sent.
                 <br /> • -H , --header - Additional header to be sent.
 
-### Basic cURL Example.
+### Basic cURL Example
 This cURL Includes --X (URL request) and --H (headers). The Jetman code for the request in curl looks as follows:
 
 ```diff
 curl"https://mock.jetmanlabs.com/8e365312-384a-4c3c-9d45-47c0c61461cc/FetchUser" -X GET -H "Content-Type: application/json";
 ```
+
+### Basic Authorization cURL
+This cURL Includes --X (URL request) and --H (headers). URL request Include Authorization part.
+
+```diff
+curl"https://mock.jetmanlabs.com/8e365312-384a-4c3c-9d45-47c0c61461cc/FetchUser" -X GET -H "Authorization: bearer $your-token";
+```
+
+### cURL Include parameters
+
+This cURL Includes --X (URL request) and --H (headers). URL request Include parameters part.
+
+```diff
+curl""https://mock.jetmanlabs.com/bf12d9f8-ee92-46c7-9ca4-a060c52fd6c7/GenerateUserBill?date=21-Oct-2021&UserId=4&BillNo=21&Amount=45"" -X GET -H "Authorization: bearer $your-token";
+
+```
+
+### How to generate cURL code in Jetman?
