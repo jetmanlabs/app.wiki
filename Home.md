@@ -438,6 +438,11 @@ Click image below to watch video [click to play]
 
 ### Import from Curl
 
+You can import cURL from Postman.
+
 - To import your cURL code into Jetman, select Import in upper left.
 - Select cURL import in Import Tab.
 - Paste your cURL in textbox and Click on Import Now button. cURL is successfully imported.
+
+[![cURLimport](https://user-images.githubusercontent.com/83591484/166620620-eabf8fc2-67bb-4610-86ce-1c5ede62019e.png)](https://user-images.githubusercontent.com/83591484/166619679-eb1dd245-1a94-40d9-966d-f6db2470d82f.mp4)
+
