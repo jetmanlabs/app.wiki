@@ -433,7 +433,7 @@ curl""https://mock.jetmanlabs.com/bf12d9f8-ee92-46c7-9ca4-a060c52fd6c7/GenerateU
 
 Click image below to watch video [click to play]
 
-[![exportcurl](https://user-images.githubusercontent.com/83591484/166619657-0723be95-87f4-4ab5-9406-9037a8c3b7af.png)https://user-images.githubusercontent.com/83591484/166619679-eb1dd245-1a94-40d9-966d-f6db2470d82f.mp4]
+[![exportcurl](https://user-images.githubusercontent.com/83591484/166619657-0723be95-87f4-4ab5-9406-9037a8c3b7af.png)](https://user-images.githubusercontent.com/83591484/166619679-eb1dd245-1a94-40d9-966d-f6db2470d82f.mp4)
 
 
 ### Import from Curl
