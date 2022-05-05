@@ -444,5 +444,6 @@ You can import cURL from Postman.
 - Select cURL import in Import Tab.
 - Paste your cURL in textbox and Click on Import Now button. cURL is successfully imported.
 
-[![cURLimport](https://user-images.githubusercontent.com/83591484/166620620-eabf8fc2-67bb-4610-86ce-1c5ede62019e.png)](https://user-images.githubusercontent.com/83591484/166619679-eb1dd245-1a94-40d9-966d-f6db2470d82f.mp4)
+[![cURLimport](https://user-images.githubusercontent.com/83591484/166620620-eabf8fc2-67bb-4610-86ce-1c5ede62019e.png)](https://user-images.githubusercontent.com/83591484/166857000-0022ca99-eb94-4a4a-844f-41fb6a85dbac.mp4)
+
 
