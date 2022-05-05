@@ -460,3 +460,7 @@ Keeping the console open while you work in Jetman will increase the visibility o
 Click image below to watch video [click to play]
 
 [![openconsole](https://user-images.githubusercontent.com/83591484/166859149-36d53ca2-cdc1-450a-abc9-11503b5c9eba.png)](https://user-images.githubusercontent.com/83591484/166860409-957bb5f9-c073-47fe-ad88-5c9be5d2abc8.mp4)
+
+### Print Response Object in Console
+
+[![consoleresponse](https://user-images.githubusercontent.com/83591484/166860651-ce08fb3a-476a-4be9-8ba1-9685912c41a4.png)](https://user-images.githubusercontent.com/83591484/166860409-957bb5f9-c073-47fe-ad88-5c9be5d2abc8.mp4)
