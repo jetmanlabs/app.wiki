@@ -24,7 +24,6 @@
 - [Import and Export from Curl](#Import-and-Export-from-Curl)
   - [Import from Curl](#Import-from-Curl)
   - [Export to Curl](#Export-to-Curl)
-- [Publish to Marketplace](#Publish-to-Marketplace)
 - [Advance Topics and Debugging](#Advance-Topics-and-Debugging)
   - [Opening Console window](#Opening-Console-window)
   - [Print Response Object in Console](#Print-Response-Object-in-Console)
