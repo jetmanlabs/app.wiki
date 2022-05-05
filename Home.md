@@ -463,4 +463,7 @@ Click image below to watch video [click to play]
 
 ### Print Response Object in Console
 
+- Open Response Extractor tab.
+- Write ``` console.log(response.body) ``` for fetch your whole response. Then Check in console window.
+
 [![consoleresponse](https://user-images.githubusercontent.com/83591484/166860651-ce08fb3a-476a-4be9-8ba1-9685912c41a4.png)](https://user-images.githubusercontent.com/83591484/166860409-957bb5f9-c073-47fe-ad88-5c9be5d2abc8.mp4)
