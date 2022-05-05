@@ -459,4 +459,4 @@ Keeping the console open while you work in Jetman will increase the visibility o
 
 Click image below to watch video [click to play]
 
-[![openconsole](https://user-images.githubusercontent.com/83591484/166859149-36d53ca2-cdc1-450a-abc9-11503b5c9eba.png)](https://user-images.githubusercontent.com/83591484/166857000-0022ca99-eb94-4a4a-844f-41fb6a85dbac.mp4)
+[![openconsole](https://user-images.githubusercontent.com/83591484/166859149-36d53ca2-cdc1-450a-abc9-11503b5c9eba.png)](https://user-images.githubusercontent.com/83591484/166860409-957bb5f9-c073-47fe-ad88-5c9be5d2abc8.mp4)
