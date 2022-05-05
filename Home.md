@@ -38,7 +38,6 @@
 - [Import and Export from Curl](#Import-and-Export-from-Curl)
   - [Import from Curl](#Import-from-Curl)
   - [Export to Curl](#Export-to-Curl)
-- [Publish to Marketplace](#Publish-to-Marketplace)
 - [Advance Topics and Debugging](#Advance-Topics-and-Debugging)
   - [Opening Console window](#Opening-Console-window)
   - [Print Response Object in Console](#Print-Response-Object-in-Console)
@@ -446,4 +445,12 @@ You can import cURL from Postman.
 
 [![cURLimport](https://user-images.githubusercontent.com/83591484/166620620-eabf8fc2-67bb-4610-86ce-1c5ede62019e.png)](https://user-images.githubusercontent.com/83591484/166857000-0022ca99-eb94-4a4a-844f-41fb6a85dbac.mp4)
 
+# Advance Topics and Debugging
+
+Jetman provides Console Window for debugging the process of finding and fixing errors. Jetman Console to help debug Jetman Suites and API Request. 
+
+### Opening Console window
+
+- Open the Jetman Console with shortcut press anywhere on jetman window and type JET.
+- 2nd way to open Console press buttom right Console Icon which is near with Eye Icon.
 
