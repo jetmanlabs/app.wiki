@@ -448,6 +448,7 @@ You can import cURL from Postman.
 # Advance Topics and Debugging
 
 Jetman provides Console Window for debugging the process of finding and fixing errors. Jetman Console to help debug Jetman Suites and API Request. 
+Keeping the console open while you work in Jetman will increase the visibility of your network calls and logged messages. That way, you can track request executions, exceptions, and errors as they happen. These real-time insights can help you identify and fix errors quickly. 
 
 ### Opening Console window
 
