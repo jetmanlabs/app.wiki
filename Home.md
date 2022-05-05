@@ -443,6 +443,8 @@ You can import cURL from Postman.
 - Select cURL import in Import Tab.
 - Paste your cURL in textbox and Click on Import Now button. cURL is successfully imported.
 
+Click image below to watch video [click to play]
+
 [![cURLimport](https://user-images.githubusercontent.com/83591484/166620620-eabf8fc2-67bb-4610-86ce-1c5ede62019e.png)](https://user-images.githubusercontent.com/83591484/166857000-0022ca99-eb94-4a4a-844f-41fb6a85dbac.mp4)
 
 # Advance Topics and Debugging
@@ -455,3 +457,6 @@ Keeping the console open while you work in Jetman will increase the visibility o
 - Open the Jetman Console with shortcut press anywhere on jetman window and type JET.
 - 2nd way to open Console press buttom right Console Icon which is near with Eye Icon.
 
+Click image below to watch video [click to play]
+
+[![openconsole](https://user-images.githubusercontent.com/83591484/166859149-36d53ca2-cdc1-450a-abc9-11503b5c9eba.png)](https://user-images.githubusercontent.com/83591484/166857000-0022ca99-eb94-4a4a-844f-41fb6a85dbac.mp4)
