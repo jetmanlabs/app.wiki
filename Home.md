@@ -494,3 +494,14 @@ Install globally to run from any dir using -g option as below:
 ```diff
 $ npm install -g jetrunner-cli
 ```
+After successful install, ensure to check version using command: ``` jetrunner-cli --version ``` 
+
+### How to run Jetman app Project?
+
+There are 3 ways to run jetman project suites:
+
+1. Run from the Jetman project dir.
+-  If you know the path of your project or find project path from settings->Project Settings window by clicking Settings icon in bottom right icon in footer.
+- Open Command line tool then cd to project dir from command line using command cd and then run the following command.
+- Write ``` jetrunner-cli ```  in command line.
+- Then all your suites in project successfully run.
