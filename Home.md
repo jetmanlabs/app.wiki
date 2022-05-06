@@ -475,6 +475,10 @@ Click image below to watch video [click to play]
 
 As we discussed above about Environment Variables enable you to store and reuse values in Jetman. Now we console the Environment Variables.
 - Open Response extractor tab.
-- Write '''console.log(${EnvKey});''' in response extractor window for print in console window
+- Write ``` console.log(${EnvKey}); ```  in response extractor window for print in console window
 
 Click image below to watch video [click to play]
+
+[![printenvvariables](https://user-images.githubusercontent.com/83591484/167062792-514c92cc-911f-429a-8f28-f343bbc21464.png)]
+(https://user-images.githubusercontent.com/83591484/167062805-f8aa5f1f-224d-4c46-a19a-7c917d9186bc.mp4)
+
