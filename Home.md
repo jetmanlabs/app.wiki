@@ -470,3 +470,11 @@ Click image below to watch video [click to play]
 Click image below to watch video [click to play]
 
 [![consoleresponse](https://user-images.githubusercontent.com/83591484/166860651-ce08fb3a-476a-4be9-8ba1-9685912c41a4.png)](https://user-images.githubusercontent.com/83591484/166861748-f2282d06-0761-4b3f-8125-4670d4985a24.mp4)
+
+### Select Env and Print Varaibles
+
+As we discussed above about Environment Variables enable you to store and reuse values in Jetman. Now we console the Environment Variables.
+- Open Response extractor tab.
+- Write '''console.log(${EnvKey});''' in response extractor window for print in console window
+
+Click image below to watch video [click to play]
