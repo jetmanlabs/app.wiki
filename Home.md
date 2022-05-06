@@ -496,6 +496,8 @@ $ npm install -g jetrunner-cli
 ```
 After successful install, ensure to check version using command: ``` jetrunner-cli --version ``` 
 
+Click image below to watch video [click to play]
+
 [![installjetrunner](https://user-images.githubusercontent.com/83591484/167064471-fc0290e3-8c95-4c23-803d-be5f26afa52c.png)](https://user-images.githubusercontent.com/83591484/167064492-9930bc5a-2e31-4510-8552-334736fc75a0.mp4)
 
 ### How to run Jetman app Project?
