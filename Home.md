@@ -481,3 +481,16 @@ Click image below to watch video [click to play]
 
 [![printenvvariables](https://user-images.githubusercontent.com/83591484/167062792-514c92cc-911f-429a-8f28-f343bbc21464.png)](https://user-images.githubusercontent.com/83591484/167062805-f8aa5f1f-224d-4c46-a19a-7c917d9186bc.mp4)
 
+# Jetrunner-cli to run suites from CLI
+
+Jetrunner is a command line interface. It allows users to run Jetman app suites requests from command line to automate API testing and integrate with CI pipeline using Jenkins or smilar build pipelines.
+
+### Installation and Usage
+
+Jetman is built on Node.Js. To run jetman, make sure you have Node.Js installed on your system. You can download and install Node.Js on Linux, Windows and MacOS. After you install **Node.Js** jetman is just command away. Install Jetman-CLI module from npm globally on your system, which allow you to run it from anywhere.
+
+Install globally to run from any dir using -g option as below:
+
+```diff
+$ npm install -g jetrunner-cli
+```
