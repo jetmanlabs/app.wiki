@@ -583,3 +583,11 @@ you can Import any publish API from marketplace in JETMAN application Which you 
 Click image below to watch video [click to play]
 
 [![ImportMarketplace](https://user-images.githubusercontent.com/83591484/167288761-da97974f-8e5c-447c-9315-246c53825be0.png)](https://user-images.githubusercontent.com/83591484/167288772-6e6fea7f-2ba4-4865-80b3-ec19eca27421.mp4)
+
+### Edit Marketplace Published API's
+
+You can edit your publish API's.Explain below with steps:
+- Open API Marketplace and make sure you have login in Marketplace.
+- Click on your Email address which is shown in sidebar.
+- Then press edit button on suite which you want to edit.
+- Then press update info.
