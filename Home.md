@@ -597,3 +597,15 @@ You can edit your publish API's.Explain below with steps:
 Click image below to watch video [click to play]
 
 [![Editmarketplace](https://user-images.githubusercontent.com/83591484/167289189-16d76f28-b650-4059-8671-b79e4a6c614b.png)](https://user-images.githubusercontent.com/83591484/167289191-289f9d1c-318d-4268-bf56-7eb36afb8bb6.mp4)
+
+# Mock Server
+
+Mock server provides dummy API's for testing purpose so you can test your application. You can open Mock server from App and from navbar also.
+
+### Create Api's
+
+How to Create Dumy API in Mock Server explained in steps below:
+- First select the method of your Request like Get, post etc.
+- Write name of Api in textbox and response which you want to display in your Api.
+- Press publish button then the dialog box appears you can copy URL and also test that Api here.
+- You can also check response in JETMAN app, Paste the Copied URL in URL section in Jetman app.
