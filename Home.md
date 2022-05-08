@@ -612,4 +612,9 @@ How to Create Dumy API in Mock Server explained in steps below:
 
 Click image below to watch video [click to play]
 
-[![mockserver](https://user-images.githubusercontent.com/83591484/167291790-12778180-4483-45d7-a359-82dba4a557c0.png)](https://user-images.githubusercontent.com/83591484/167291799-ddd66bc1-3624-4ed0-b15a-16d8525e69ce.mp4)
+[![mockserver](https://user-images.githubusercontent.com/83591484/167291790-12778180-4483-45d7-a359-82dba4a557c0.png)](https://user-images.githubusercontent.com/83591484/167291799-ddd66bc1-3624-4ed0-b15a-16d8525e69ce.mp4)'
+
+# FAQ's
+
+Frequently asked questions for Jetman App
+
