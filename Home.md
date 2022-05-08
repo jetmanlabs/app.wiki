@@ -514,3 +514,18 @@ There are 3 ways to run jetman project suites:
 Click image below to watch video [click to play]
 
 [![jetrunercli](https://user-images.githubusercontent.com/83591484/167286635-f022040b-5311-488c-a65d-99e4dbdbdae6.png)](https://user-images.githubusercontent.com/83591484/167286643-4f74d34f-b385-490b-b7e3-d3915e7cd840.mp4)
+
+2. Run using option --project.<br>
+With this option, you user can run from any dir by specifying the project path as below. Replace PATH_OF_PROJECT_TO_RUN with actual project filessytem path. Recommend to use absolute path.
+
+```diff
+$ jetrunner-cli --project PATH_OF_PROJECT_TO_RUN
+```
+
+3. Using config file.<br>
+
+Using config file, this apporach works better if you have multiple projects with various parameters. users can create profiles in json format and run with confie file path and profile to run. steps: Create a file named configfile.json and create profile enteries with run time options as below and save the file. The sample config can also be downloaded from [https://jetmanlabs.com/assets/configfile.json](https://jetmanlabs.com/assets/configfile.json) . Enter project value as path of project and user can change profile name ans values of run time params like iteration from 1 to 2 or more etc.
+
+```diff
+$ jetrunner-cli --configFile CONFIG_FILR_PATH --profile NAME_OF_PROFILE_TO_RUN
+```
