@@ -529,3 +529,31 @@ Using config file, this apporach works better if you have multiple projects with
 ```diff
 $ jetrunner-cli --configFile CONFIG_FILR_PATH --profile NAME_OF_PROFILE_TO_RUN
 ```
+
+### Command Line Options
+
+Jetrunner CLI provides a rich set of options to customize a run. You can retrieve a list of options by running it with jetrunner-cli --help .
+
+1. **--project:** Full absolute path of project to run. Relative path is not recommended.
+
+2. **--delay:** Delay (in ms)
+
+3. **--iteration:** number of iterations to run, default 1.
+
+4. **--timeout :** Request timeout (in ms), default 60000 ms.
+
+5. **--configFile:** path of a Jetman configuration file
+
+6. **--env :** Active enviroment template, if ot given default env will taken.
+
+7. **--tokenId:** Jetman token (to publish data to dashboard). Not supported at the moment.
+
+8. **--profile:** Profile name from config file. This option works with config file having multiple profiles.
+
+9. **--clear:** Clear the console, default false.
+
+10. **--debug:** Prints parsed arguments, default true to show failed request logs, default true.
+
+11. **--showAll true:** Display detailed log data for requests/response, default false. (show only failed requests logs. works with --debug)
+
+12. **--publish:** Publish data to dashboard (Jetman dashboard). This feature is not supported yet.
