@@ -591,3 +591,7 @@ You can edit your publish API's.Explain below with steps:
 - Click on your Email address which is shown in sidebar.
 - Then press edit button on suite which you want to edit.
 - Then press update info.
+
+Click image below to watch video [click to play]
+
+[![Editmarketplace](https://user-images.githubusercontent.com/83591484/167289189-16d76f28-b650-4059-8671-b79e4a6c614b.png)](https://user-images.githubusercontent.com/83591484/167289191-289f9d1c-318d-4268-bf56-7eb36afb8bb6.mp4)
