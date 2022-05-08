@@ -509,3 +509,8 @@ There are 3 ways to run jetman project suites:
 - Open Command line tool then cd to project dir from command line using command cd and then run the following command.
 - Write ``` jetrunner-cli ```  in command line.
 - Then all your suites in project successfully run.
+- If you want to show all yor request response then type ``` jetrunner-cli --showAll true ```.
+
+Click image below to watch video [click to play]
+
+[![jetrunercli](https://user-images.githubusercontent.com/83591484/167286635-f022040b-5311-488c-a65d-99e4dbdbdae6.png)](https://user-images.githubusercontent.com/83591484/167286643-4f74d34f-b385-490b-b7e3-d3915e7cd840.mp4)
