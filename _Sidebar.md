@@ -36,4 +36,6 @@
   - [Publish to Marketplace](#Publish-to-Marketplace)
   - [Import from Marketplace](#Import-from-Marketplace)
   - [Edit Marketplace Published API's](#Edit-Marketplace-Published-API's)
+- [Mock Server](#Mock-Server)
+  - [Create Api's](#Create-Api's)
 - [FAQ's](#FAQ's)
