@@ -557,3 +557,26 @@ Jetrunner CLI provides a rich set of options to customize a run. You can retriev
 11. **--showAll true:** Display detailed log data for requests/response, default false. (show only failed requests logs. works with --debug)
 
 12. **--publish:** Publish data to dashboard (Jetman dashboard). This feature is not supported yet.
+
+# Marketplace
+
+Easily store and collaborate around all your API artifacts on one central platform. Jetman can store and manage API
+
+### Publish to Marketplace
+
+you can publish API marketplace on JETMAN application. After clicking on API Marketplace,it opens website showing published API’s.Which you used for testing purpose. Explain below with steps:
+
+- Select three dots Which Suite you want to publish and Select Add to marketplace from dropdown.
+- Fill All the details about your API.
+- Press Publish API after fill all details.
+- Then your suite will show in Api Marketplace.
+
+### Import from Marketplace
+
+you can Import any publish API from marketplace in JETMAN application Which you used for testing purpose. Explain below with steps:
+
+- You Can select any API from API marketplace.
+- Press Open in Jetman button then dialog box is appear press open button from dialog box.
+- Then Set project name by your choice and choose directory where you wanna save project.
+- Then Test that API.
+- 
