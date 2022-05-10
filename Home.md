@@ -89,7 +89,7 @@ Click image below to watch video [click to play]
 
 Jetman app saves all project suites and request data to user defined local filesystem and users can use github to collaborate with ther developers within their organizations. This way user credentials are safe within their premises without worrying about security and their API data on third party cloud providers. This makes Jetman unique and provides users a secure API deevlopment environment and saves all data in your premises.
 
-- Open Jetman app and click on **+New** button (green button on top left)
+- Open Jetman app and click on **New +** button (green button on top left)
 - Enter the project name and select where to create/save that project in your system.
 - After click on "create" button the project will created. Now yo can create suites and requests to save in this project.
 
