@@ -621,5 +621,6 @@ Frequently asked questions for Jetman App
 ### How to use token in other request?
 
 Refer topic-  How to use runtime-variables in requests?
-Setenv
+
+In Below screenshot **access-token** is run time variable so we use in other request  syntax- **${access-token}** .
 ![usesetenv](https://user-images.githubusercontent.com/83591484/168203553-8a95212b-688a-4abd-9f23-2341c740b2ef.PNG)
