@@ -43,7 +43,7 @@
   - [Print Response Object in Console](#Print-Response-Object-in-Console)
   - [Select Env and Print Varaibles](#Select-Env-and-Print-Varaibles)
   - [Print Runtime Varaibles](#Print-Runtime-Varaibles)
-- [Jetrunner-cli (Run APi suites from command line)](#Jetrunner-cli-(Run-APi-suites-from-command-line))
+- [Jetrunner-cli Run APi suites from command line](#Jetrunner-cli-Run-APi-suites-from-command-line)
   - [Installation and Usage](#Installation-and-Usage)
   - [Command Line Options](#Command-Line-Options)
 - [Marketplace](#Marketplace)
@@ -483,7 +483,7 @@ Click image below to watch video [click to play]
 
 [![printenvvariables](https://user-images.githubusercontent.com/83591484/167062792-514c92cc-911f-429a-8f28-f343bbc21464.png)](https://user-images.githubusercontent.com/83591484/167062805-f8aa5f1f-224d-4c46-a19a-7c917d9186bc.mp4)
 
-# Jetrunner-cli (Run APi suites from command line)
+# Jetrunner-cli Run APi suites from command line
 
 Jetrunner is a command line interface. It allows users to run Jetman app suites requests from command line to automate API testing and integrate with CI pipeline using Jenkins or smilar build pipelines.
 
